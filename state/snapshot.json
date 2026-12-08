@@ -1,55 +1,55 @@
 {
   "domestic_last": {
     "ag": {
-      "date": "2026-12-04",
-      "settle": 10827.0
+      "date": "2026-12-07",
+      "settle": 10785.0
     },
     "au": {
-      "date": "2026-12-04",
-      "settle": 802.34
+      "date": "2026-12-07",
+      "settle": 803.1
     },
     "pr": {
-      "date": "2026-12-04",
-      "settle": 7982.0
+      "date": "2026-12-07",
+      "settle": 7912.0
     },
     "sc": {
-      "date": "2026-12-04",
-      "settle": 606.0
+      "date": "2026-12-07",
+      "settle": 593.0
     }
   },
   "last_push": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "ok": true
   },
   "main_contracts": {
     "ag": {
       "contract": "ag2702",
       "full_name": "白银2702",
-      "open_interest": 284771.0,
-      "price": 10852.0,
-      "volume": 1514526.0
+      "open_interest": 289804.0,
+      "price": 10941.0,
+      "volume": 980751.0
     },
     "au": {
       "contract": "au2702",
       "full_name": "黄金2702",
-      "open_interest": 160566.0,
-      "price": 809.12,
-      "volume": 436846.0
+      "open_interest": 163568.0,
+      "price": 814.68,
+      "volume": 289861.0
     },
     "pr": {
       "contract": "pr2701",
       "full_name": "瓶片2701",
-      "open_interest": 32744.0,
-      "price": 7964.0,
-      "volume": 51109.0
+      "open_interest": 30249.0,
+      "price": 7860.0,
+      "volume": 48098.0
     },
     "sc": {
-      "contract": "sc2701",
-      "full_name": "上海原油2701",
-      "open_interest": 17015.0,
-      "price": 603.4,
-      "volume": 86954.0
+      "contract": "sc2702",
+      "full_name": "上海原油2702",
+      "open_interest": 18437.0,
+      "price": 572.2,
+      "volume": 33752.0
     }
   },
-  "updated_at": "2026-12-07T08:40:20+00:00"
+  "updated_at": "2026-12-08T11:03:37+00:00"
 }
